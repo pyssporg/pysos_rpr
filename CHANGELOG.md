@@ -5,6 +5,23 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Archived] - 2026-12-02
+
+### Changed
+
+- **Repository archived.** The RPR protocol and the RPR FMU builder moved to
+  `pyfmi_rpr` 0.3.0, which now owns the proto sources, generated bindings,
+  reference messages, schema table, RPR/DIS mapping and SysML port, and builds
+  the RPR communication FMU with `pyfmi_interop`.
+- `pysos_rpr` is no longer installed, tested, imported, or built. No
+  compatibility API or shim is provided; use `pyfmi_rpr` instead. Decision
+  record `DEC-002` supersedes `DEC-001`.
+
+### Removed
+
+- Implementation, packaging, tests, tooling, generated bindings, CI workflows
+  and the local `docs/rpr-mapping.md` copy.
+
 ## [0.2.0] - 2026-11-24
 
 ### Added
